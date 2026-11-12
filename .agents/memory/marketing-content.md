@@ -57,8 +57,8 @@ Use simple root-level contractor landing-page URLs rather than nesting them unde
 **How to apply:** Keep future contractor landing URLs short and follow the owner's approved spelling and capitalization. Preserve compatibility for old shared links when changing a public path.
 
 # Pricing model
-The owner selected “One flat company price” rather than pricing by team size or active permit volume.
+The owner selected one flat company price of **$199 USD per month**, rather than pricing by team size or active permit volume.
 
-**Why:** The owner explicitly chose this model when structuring the public pricing presentation.
+**Why:** The owner explicitly chose the flat-company model and supplied 199 as the monthly price in USD.
 
-**How to apply:** Propose a single company plan, not user-count or permit-volume tiers. No dollar amount, annual discount, or unlimited-usage promise has been approved.
+**How to apply:** Use a single $199/month company plan, not user-count or permit-volume tiers. No annual discount or unlimited-usage promise has been approved. Demo and trial CTAs remain requests rather than checkout or automatic activation.
