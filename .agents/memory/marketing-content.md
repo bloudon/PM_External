@@ -62,3 +62,5 @@ The owner selected one flat company price of **$199 USD per month**, rather than
 **Why:** The owner explicitly chose the flat-company model and supplied 199 as the monthly price in USD.
 
 **How to apply:** Use a single $199/month company plan, not user-count or permit-volume tiers. No annual discount or unlimited-usage promise has been approved. Demo and trial CTAs remain requests rather than checkout or automatic activation.
+
+**Publication status:** The owner explicitly chose “Keep it as a draft.” Do not publish the pricing section or enable Pricing navigation without a new request to do so.
