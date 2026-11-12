@@ -28,3 +28,17 @@ mtime_ms = 1793283082874
 storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:b7f62581-c508-4708-905f-76af4e749ece/4e7eb7a1-4e09-41c3-8562-a14b98159479/39b63ab9-74ae-4aaf-8c60-b83b918ee6c2"
 storage_version_token = "1793283383855222"
 content_type = "image/jpeg"
+
+[[outputs]]
+id = "qfOczS5oQKaACvhq2D2KA"
+uri = "file://generated-artifacts/legal/permitsmanager-legal-review.html"
+type = "html"
+title = "Privacy Policy and Website Terms: review drafts"
+description = "Both draft documents for BLOUD-Soft, LLC DBA PermitsManager.com, with open decisions marked. Not published to the website."
+logical_id = "06cea0a2-503e-44eb-9e48-b40dc80a7233"
+content_hash = "sha256:2ea6c1e9a75dc8ae54cad7b7baabb668b199d151c7f13fe5e21a12af65ab5df4"
+size = 17201
+mtime_ms = 1794514792625
+storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:b7f62581-c508-4708-905f-76af4e749ece/06cea0a2-503e-44eb-9e48-b40dc80a7233/69a97b34-74ab-48a5-9c74-69db56036bab"
+storage_version_token = "1794514806888313"
+content_type = "text/html"

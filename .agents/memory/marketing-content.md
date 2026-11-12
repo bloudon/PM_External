@@ -28,6 +28,12 @@ The owner chose to leave the current Privacy and Terms pages unchanged and said,
 
 **How to apply:** Do not replace the current legal pages with fabricated approved terms during unrelated content work. Ask for owner-approved text before changing them.
 
+The owner subsequently requested drafts of both marketing-site legal documents for review, without approving publication. The confirmed legal operator is BLOUD-Soft, LLC DBA PermitsManager.com, registered in Florida, USA.
+
+**Why:** The owner supplied these business details when asked who should be named in the drafts.
+
+**How to apply:** Use the confirmed entity and jurisdiction in legal drafts. Keep application subscription and customer-data terms separate from marketing-site terms. Do not treat draft preparation as approval to replace the public legal pages.
+
 # Owner-confirmed setup capabilities
 Describe onboarding as a guided walkthrough to get users up and running fast. Existing contractors can be imported. QuickBooks will pull in accounts and fees for a quick, painless setup.
 
