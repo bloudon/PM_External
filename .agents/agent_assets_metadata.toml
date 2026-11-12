@@ -56,3 +56,31 @@ mtime_ms = 1794515273589
 storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:b7f62581-c508-4708-905f-76af4e749ece/820a6981-6aef-42ef-81eb-508c0fbed1ec/9b375875-8561-4718-aaf9-284d01d9a214"
 storage_version_token = "1794515287048703"
 content_type = "text/html"
+
+[[outputs]]
+id = "_wEQIr8cy7sNZOVqFe1jw"
+uri = "file://generated-artifacts/legal/permitsmanager-attorney-review-packet.docx"
+type = "word_document"
+title = "Attorney-review packet: editable Word document"
+description = "Cover memo, confirmed facts, proposed commitments, questions for counsel, both legal candidates, and an internal launch checklist. Review only; not published."
+logical_id = "637ef425-4227-4807-ac2e-69e6fa09ff30"
+content_hash = "sha256:d27c993d088104dd4c1a3ef4ebae830dbd6b3ea7f3ba0767b104a2dcbcab1a1d"
+size = 10862
+mtime_ms = 1794516141058
+storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:b7f62581-c508-4708-905f-76af4e749ece/637ef425-4227-4807-ac2e-69e6fa09ff30/4d82b317-93be-46cb-85e2-f69952d21cf0"
+storage_version_token = "1794516152710558"
+content_type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
+[[outputs]]
+id = "3J7GNgBHi2QE_gSi-q9nx"
+uri = "file://generated-artifacts/legal/permitsmanager-attorney-review-packet.pdf"
+type = "pdf"
+title = "Attorney-review packet: PDF"
+description = "14-page reference copy of the review packet. Proposed retention settings and unresolved operational facts are explicitly identified."
+logical_id = "dcfe90ae-4f79-4047-84b4-f013bca468e4"
+content_hash = "sha256:414f198aa1468e5c78a1b38ed3536ae0a480399e45991fb8c8d4589428ad368e"
+size = 118721
+mtime_ms = 1794516144306
+storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:b7f62581-c508-4708-905f-76af4e749ece/dcfe90ae-4f79-4047-84b4-f013bca468e4/12cab22e-012a-4943-bc2b-d302db525db3"
+storage_version_token = "1794516153134096"
+content_type = "application/pdf"
