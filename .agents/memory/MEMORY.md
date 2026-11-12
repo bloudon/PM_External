@@ -2,3 +2,4 @@
 - [Marketing content approvals](marketing-content.md) — genuine screenshot crops are approved; the owner will update Privacy and Terms later.
 - [Website email provider](website-email.md) — SMTP2GO with STARTTLS on port 587; credentials stay server-side.
 - [Video browser compatibility](video-compatibility.md) — the test browser lacks H.264 support; preserve a broadly supported alternate encoding.
+- [Marketing analytics](marketing-analytics.md) — direct GA4, private previews, no form data; manual page views require Google property settings.

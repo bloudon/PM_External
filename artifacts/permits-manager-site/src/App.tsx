@@ -23,6 +23,7 @@ import About from '@/pages/about';
 import { DemoPage, SignupPage, ContactPage } from '@/pages/forms-pages';
 import { PrivacyPage, TermsPage } from '@/pages/legal';
 import { contractorPath, tradePaths, legacyLandingPaths, landingRedirectTarget } from '@/lib/landing-routes';
+import { Analytics } from '@/components/analytics';
 
 function LegacyLandingRedirect({ path }: { path: string }) {
   const target = landingRedirectTarget(path, window.location.search, window.location.hash);
@@ -69,6 +70,7 @@ function App() {
       <TooltipProvider>
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
           <Router />
+          <Analytics />
         </WouterRouter>
         <Toaster />
       </TooltipProvider>

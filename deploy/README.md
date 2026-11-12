@@ -397,6 +397,60 @@ No Nginx reload, API restart, or server-side redirect configuration is needed fo
 
 For later updates, pull/build, then restart **only** `permitsmanager-marketing-api`. Environment changes require that restart; static rebuilds alone do not. Nginx needs reloading only after a configuration edit and successful `nginx -t`.
 
+## GA4 marketing-site analytics
+
+The frontend directly loads Google Analytics with measurement ID `G-TQYCTSDYRR`.
+Do **not** also install the previously supplied `GTM-PRV9JLBF` container or
+another GA4 snippet for this same stream. No secrets or backend configuration are
+needed. Only `permitsmanager.com` and `www.permitsmanager.com` initialize tracking;
+Replit previews, localhost, the application subdomain, and other hostnames do not.
+
+### Required Google Analytics setting
+
+Before deploying, open **Admin → Data streams → the marketing website stream**.
+Turn **Enhanced measurement off** for this stream and save. The website sends
+its own initial and client-side-navigation `page_view` events and fixed marketing
+events. Disabling Enhanced measurement avoids duplicate history-based page views
+and automatically collected form interactions.
+
+Google specifically documents that `send_page_view: false` alone does not disable
+Enhanced Measurement history tracking:
+<https://developers.google.com/analytics/devguides/collection/ga4/views>.
+If retaining other Enhanced measurement features later, at minimum disable
+**Page views → Advanced settings → Page changes based on browser history events**
+and review form interactions and other automatically collected parameters.
+
+Tracked events:
+- `page_view`: initial load, navigation, and browser Back/Forward, not query-only form edits.
+- `cta_request_demo`, `cta_get_started`, `cta_sign_in`: existing tagged CTA links.
+- `demo_submitted`, `signup_submitted`, `contact_submitted`: only after the backend
+  successfully accepts the existing form request. These are leads, not activated
+  trials or paid subscriptions.
+
+The integration accepts no form payloads. Query strings and fragments are
+excluded from page URLs, and referrers are reduced to the referring origin.
+This intentionally omits query-based campaign attribution. Advertising
+personalization and Google Signals are disabled in the tag configuration.
+Do not enable Tag Manager tags, URL parameters, custom dimensions, or automatic
+collection that transmit names, emails, phone numbers, or message content.
+
+Privacy and Terms remain owner-managed and unchanged. Review the privacy
+disclosure and any cookie-consent requirements before enabling analytics for
+visitors; this change does not implement a consent banner or certify compliance.
+
+After pushing the changes to GitHub, deploy with the existing frontend-only
+pull/build instructions above. No marketing-API restart or Nginx reload is needed.
+Then visit `https://permitsmanager.com/` with an ad blocker disabled for the test,
+navigate to a landing page and the demo form without submitting it, and check
+GA4 **Realtime** for page views and the CTA event. Browser Network should show
+one `gtag/js?id=G-TQYCTSDYRR` loader and requests to Google's collection endpoint;
+check that page locations contain no form fields or query strings.
+Realtime is the live-data acceptance check; local unit tests verify queued
+commands without sending traffic to Google. Standard reports can take longer
+to populate. If desired, mark the three successful submission events as GA4
+key events once they have been observed. Do not submit real lead forms merely
+to test analytics without authorization.
+
 ## Legacy database mode: not part of this launch
 
 Only if database persistence is explicitly requested again: use a separate database and restricted login, review the schema, and back up production data before applying changes. Do not point marketing schema tools at the existing application's database. Load `DATABASE_URL` from a protected environment file; do not paste credentials into a command or shell history.
