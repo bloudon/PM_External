@@ -45,3 +45,19 @@ _Populate as you build — sharp edges, "always run X before Y" rules._
 ## Pointers
 
 - See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
+
+## Shared memory
+
+For cross-session context, product decisions, open questions, and handoffs for this Permits Manager marketing website (shared with the main Permits Manager application), use the private GitHub repository `bloudon/memex` at `projects/permits-manager/`.
+
+At the start of a substantial session on this website:
+
+- Read `AGENTS.md`, `DASHBOARD.md`, and `context/preferences.md` from `bloudon/memex` (`main`).
+- Read `projects/permits-manager/README.md` for the shared overview, `projects/permits-manager/marketing-website.md` for website-specific context, `projects/permits-manager/decisions.md`, `projects/permits-manager/open-questions.md`, and the latest relevant website handoff in `projects/permits-manager/handoffs/`.
+- Keep website implementation details in `marketing-website.md` and website handoffs separate from `application.md`. Cross-check marketing claims against `application.md` and flag conflicts in `open-questions.md` rather than silently rewriting either source.
+
+Before ending a substantial session or when asked to save/handoff:
+
+- Save updates to `bloudon/memex` via a uniquely named branch and pull request following `AGENTS.md` and `guides/everyday-commands.md`.
+- Never write secrets, API keys, passwords, tokens, raw SMTP credentials, or unnecessary private/customer records to Memex.
+
